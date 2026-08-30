@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vanshi's Little Universe 🌙</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Quicksand:wght@400;600;700&display=swap');
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Quicksand,sans-serif}body{color:#514357;background:#fff8fc}button{font:inherit}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px;position:relative;overflow:hidden}.hidden{display:none!important}
+.card{max-width:760px;width:100%;text-align:center;position:relative;z-index:2}.small{font-size:.76rem;letter-spacing:3px;text-transform:uppercase;opacity:.68}
+h1,h2{font-family:'Baloo 2',cursive;margin:8px 0}h1{font-size:clamp(3.3rem,11vw,6.5rem);line-height:.9}h2{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1}
+p{font-size:1.06rem;line-height:1.75}.btn{border:0;border-radius:999px;padding:14px 25px;background:#fff;color:#674e69;font-weight:700;cursor:pointer;box-shadow:0 10px 30px #a983a833;transition:.2s}.btn:hover{transform:translateY(-3px)}
+#intro{background:radial-gradient(circle at 50% 42%,#fff 0,#fff5fb 42%,#eee2f2 100%)}.stars{position:absolute;inset:0}.star{position:absolute;animation:twinkle 2.8s infinite ease-in-out}@keyframes twinkle{50%{opacity:.18;transform:scale(.65)}}
+.gift{font-size:5rem;margin:25px auto;cursor:pointer;animation:float 2s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px) rotate(2deg)}}
+
+/* REAL LITTLE UNIVERSE */
+#world{background:radial-gradient(circle at 50% 45%,#43325c 0,#1d1832 38%,#0c0b1d 100%);color:#fff}
+.space{position:absolute;inset:0;overflow:hidden}.nebula{position:absolute;border-radius:50%;filter:blur(45px);opacity:.22}.n1{width:45vw;height:45vw;background:#b98bd5;left:-18vw;top:10vh}.n2{width:40vw;height:40vw;background:#8ca9e9;right:-18vw;bottom:0}
+.universe{width:min(1000px,100%);text-align:center;position:relative;z-index:2}.universe h2{color:#fff;text-shadow:0 0 25px #d9b9ff66}.subtitle{color:#eadff1}
+.orbit-stage{width:min(720px,92vw);height:min(620px,75vh);min-height:520px;margin:0 auto;position:relative}
+.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:190px;height:190px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,#fff7ff,#d9b8ef 42%,#765a91 75%,#4a3560);box-shadow:0 0 25px #f5dcff,0 0 75px #d9b8ef99,0 0 140px #9d78c766;animation:pulse 3s infinite}.core .big{font-size:3.3rem}.core b{font-family:'Baloo 2';font-size:1.4rem;color:#4b365b}@keyframes pulse{50%{box-shadow:0 0 35px #fff,0 0 95px #d9b8efbb,0 0 170px #9d78c788}}
+.ring{position:absolute;left:50%;top:50%;border:1px solid #eadbfa33;border-radius:50%;transform:translate(-50%,-50%) rotate(-8deg)}.r1{width:360px;height:360px}.r2{width:570px;height:570px;transform:translate(-50%,-50%) rotate(18deg)}
+.planet{position:absolute;width:125px;min-height:112px;border:1px solid #ffffff22;border-radius:28px;background:#ffffff12;color:#fff;backdrop-filter:blur(9px);box-shadow:0 10px 35px #0005;padding:12px;cursor:pointer;transition:.3s}.planet:hover{transform:scale(1.08) translateY(-5px);background:#ffffff22;box-shadow:0 0 30px #e9cfff66}.planet span{font-size:2.2rem;display:block}.planet b{font-size:.95rem}.p1{left:3%;top:12%}.p2{right:3%;top:12%}.p3{left:-1%;bottom:10%}.p4{right:-1%;bottom:10%}.p5{left:50%;top:0;transform:translateX(-50%)}.p5:hover{transform:translateX(-50%) scale(1.08) translateY(-5px)}.p6{left:50%;bottom:0;transform:translateX(-50%)}.p6:hover{transform:translateX(-50%) scale(1.08) translateY(-5px)}
+.secret{position:absolute;right:3%;bottom:3%;border:0;background:transparent;color:#fff8;font-size:1.3rem;cursor:pointer}.secret:hover{color:#fff;transform:scale(1.2)}
+.backup{font-size:.78rem;color:#ddd0e6;margin-top:4px;opacity:.8}
+
+/* MODALS + OTHER SCREENS */
+.modal{position:fixed;inset:0;background:#20172bba;display:flex;align-items:center;justify-content:center;padding:20px;z-index:20}.modalbox{position:relative;background:#fffaff;border-radius:30px;padding:32px;max-width:650px;width:100%;max-height:85vh;overflow:auto;box-shadow:0 25px 80px #0008;color:#514357}.close{position:absolute;right:17px;top:12px;border:0;background:none;font-size:1.6rem;cursor:pointer}.note{background:#fffdf4;border-radius:18px;padding:25px;text-align:left;box-shadow:0 8px 25px #8f6c3218}.balloons,.quiz{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.balloon{border:0;background:none;font-size:4rem;cursor:pointer}.option{border:2px solid #efdceb;background:#fff;border-radius:18px;padding:15px;cursor:pointer}
+#wishscreen{background:linear-gradient(#101127,#1d1731);color:#fff;text-align:center}.shooting{font-size:5rem;animation:shoot 3.2s infinite}@keyframes shoot{0%{transform:translate(-35vw,-20vh);opacity:0}35%{opacity:1}70%{transform:translate(20vw,10vh);opacity:1}100%{transform:translate(45vw,25vh);opacity:0}}
+#final{background:linear-gradient(135deg,#fff0f7,#f0ecff);text-align:center}.heart{font-size:3.2rem;animation:float 1.8s infinite}
+@media(max-width:650px){.orbit-stage{min-height:570px;height:72vh}.core{width:145px;height:145px}.core .big{font-size:2.5rem}.core b{font-size:1.1rem}.planet{width:105px;min-height:98px;padding:8px}.planet span{font-size:1.8rem}.r1{width:290px;height:290px}.r2{width:430px;height:430px}.p1{left:0;top:10%}.p2{right:0;top:10%}.p3{left:0;bottom:12%}.p4{right:0;bottom:12%}.p5{top:0}.p6{bottom:0}}
+</style></head><body>
+
+<section id="intro" class="screen"><div class="stars" id="stars"></div><div class="card">
+<div class="small">a tiny birthday surprise</div><h1>Hey Vanshiii 🌙</h1><p><i>For once, the internet has something made just for you.</i></p>
+<div class="gift" onclick="openWorld()">🎁</div><button class="btn" onclick="openWorld()">Enter ✨</button></div></section>
+
+<section id="world" class="screen hidden"><div class="space"><div class="nebula n1"></div><div class="nebula n2"></div></div>
+<div class="universe"><div class="small">welcome to</div><h2>Vanshi's Little Universe 🌷</h2><p class="subtitle">Six little places. Take your time and explore.</p>
+<div class="orbit-stage"><div class="ring r1"></div><div class="ring r2"></div>
+<div class="core"><div class="big">🌷</div><b>VANSHI</b><small>birthday universe</small></div>
+<button class="planet p1" onclick="wish()"><span>🌸</span><b>A Little Wish</b></button>
+<button class="planet p2" onclick="mail()"><span>💌</span><b>You Have Mail</b></button>
+<button class="planet p3" onclick="balloons()"><span>🎈</span><b>Pop The Balloons</b></button>
+<button class="planet p4" onclick="quiz()"><span>🧩</span><b>Birthday Quiz</b></button>
+<button class="planet p5" onclick="makeWish()"><span>🌠</span><b>Make A Wish</b></button>
+<button class="planet p6" onclick="finale()"><span>🎁</span><b>One Last Thing</b></button>
+<button class="secret" onclick="secret()" aria-label="secret">✦</button></div>
+<div class="backup">✦ There might be something tiny hidden around here…</div></div></section>
+
+<section id="wishscreen" class="screen hidden"><div class="card"><div class="shooting">🌠</div><h2>Make a wish.</h2><p>Close your eyes for a second.</p><p>Think of something you really want this year.</p><p><b>Got it?</b></p><p>I hope you get it. ✨</p><button class="btn" onclick="back()">← Back</button></div></section>
+
+<div id="modal" class="modal hidden" onclick="if(event.target===this)closeModal()"><div class="modalbox"><button class="close" onclick="closeModal()">×</button><div id="content"></div></div></div>
+
+<section id="final" class="screen hidden"><div class="card"><div class="heart">🌷</div><div class="small">and that's it…</div><h2>HAPPY BIRTHDAY! 🎉</h2>
+<p>I hope this little corner of the internet made you smile, even for a moment.</p><p><b>Have an amazing birthday and an even better year ahead. ✨</b></p>
+<p>— from someone who wanted to make today a tiny bit more special</p>
+<p style="margin-top:28px;font-size:.95rem"><b>P.S. 🌷</b><br><i>If you haven't explored everything yet, go back and look around… there might still be something tiny hiding for you. 👀✨</i></p>
+<button class="btn" onclick="back()">← Explore again</button></div></section>
+
+<script>
+const stars=document.getElementById('stars');for(let i=0;i<65;i++){let s=document.createElement('span');s.className='star';s.textContent=['✦','✧','·','✶'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*18)+'px';s.style.animationDelay=Math.random()*2.8+'s';stars.appendChild(s)}
+function hide(){['intro','world','wishscreen','final'].forEach(id=>document.getElementById(id).classList.add('hidden'))}
+function openWorld(){hide();document.getElementById('world').classList.remove('hidden');scrollTo(0,0)}
+function back(){hide();document.getElementById('world').classList.remove('hidden');scrollTo(0,0)}
+function modal(x){document.getElementById('content').innerHTML=x;document.getElementById('modal').classList.remove('hidden')}
+function closeModal(){document.getElementById('modal').classList.add('hidden')}
+function wish(){modal('<div class="small">a little wish 🌸</div><h2>For your birthday</h2><p>May this year bring you lots of reasons to smile, good people around you, peaceful days, exciting moments, and plenty of memories worth keeping.</p><p><b>Have a really, really good day. 🌷</b></p>')}
+function mail(){modal('<div class="small">you have mail 💌</div><h2>A little note</h2><div class="note"><p>Hey Vanshi,</p><p>I wanted to wish you properly, so instead of just sending a normal birthday message, I made this tiny thing for you.</p><p>I hope you have a genuinely amazing day and that this year gives you lots of good moments, new experiences and reasons to smile.</p><p>Anyway, enough of my dramatic website-making skills 😭😂</p><p><b>Happy Birthday once again! 🌷</b></p><p>Enjoy your day!</p></div>')}
+const msgs=['A year full of good surprises ✨','More laughter than stress 😂','Lots of moments worth remembering 🌸','And obviously… birthday cake 🎂','A peaceful year ahead 🌷','Many reasons to smile 💫'];
+function balloons(){modal('<div class="small">pop them all 🎈</div><h2>Balloon Room</h2><p>Tap the balloons!</p><div class="balloons">'+msgs.map(m=>'<button class="balloon" onclick="pop(this,\''+m+'\')">🎈</button>').join('')+'</div>')}
+function pop(el,m){el.textContent='✨';setTimeout(()=>alert(m),60)}
+function quiz(){modal('<div class="small">very important science</div><h2>Birthday Energy Test 🧩</h2><p><b>Pick your birthday mood:</b></p><div class="quiz">'+['🎉 Chaotic','🌸 Soft & peaceful','😎 Main character','😴 Sleep + cake'].map(x=>'<button class="option" onclick="answer(\''+x+'\')">'+x+'</button>').join('')+'</div>')}
+function answer(x){document.getElementById('content').innerHTML='<div class="small">scientific result</div><h2>Excellent choice 😂</h2><p>Your official birthday result:</p><p style="font-size:1.5rem"><b>'+x+'</b></p><p>Whatever the mood, today is still a day to enjoy. ✨</p><button class="btn" onclick="closeModal()">Continue exploring</button>'}
+function makeWish(){hide();document.getElementById('wishscreen').classList.remove('hidden');scrollTo(0,0)}
+function secret(){modal('<div class="small">secret unlocked 🔐</div><h2>WAIT… YOU FOUND THIS?! 👀</h2><p>Okay, this was supposed to be hidden. 😂</p><p>Since you found it, you get one extra birthday wish:</p><p><b>May something unexpectedly good happen to you this year. ✨</b></p>')}
+function finale(){hide();document.getElementById('final').classList.remove('hidden');scrollTo(0,0);for(let i=0;i<100;i++){let c=document.createElement('span');c.textContent=['🎉','✨','🌸','💫','🎈'][Math.floor(Math.random()*5)];c.style.position='fixed';c.style.left=Math.random()*100+'vw';c.style.top='-20px';c.style.fontSize=(14+Math.random()*20)+'px';c.style.zIndex=30;c.style.transition='transform 2.5s linear,opacity 2.5s';document.body.appendChild(c);setTimeout(()=>{c.style.transform='translateY('+(100+Math.random()*100)+'vh) rotate('+(Math.random()*700-350)+'deg)';c.style.opacity=0},50);setTimeout(()=>c.remove(),2800)}}
+</script></body></html>
